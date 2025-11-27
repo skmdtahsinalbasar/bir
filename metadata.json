@@ -1,0 +1,7 @@
+{
+  "name": "Se Njuti's 16th Wish",
+  "description": "A magical interactive birthday candle for Se Njuti's 16th birthday.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
